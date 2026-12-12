@@ -1,0 +1,9 @@
+artifacts/
+data/
+results/
+notebooks/
+mlflow.db
+mlruns/
+models/*.pt
+.git/
+**/__pycache__/
